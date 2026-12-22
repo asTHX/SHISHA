@@ -1,0 +1,12 @@
+{
+  "appId": "com.sable.instrument",
+  "appName": "Sable",
+  "webDir": "dist",
+  "backgroundColor": "#EAECE8",
+  "android": {
+    "backgroundColor": "#EAECE8",
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}
