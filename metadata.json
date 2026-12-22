@@ -1,0 +1,8 @@
+{
+  "name": "Sable · 鸣砂",
+  "description": "A pocket acoustic Chladni sand-plate instrument uniting tactile spring physics, procedural resonance sound, and sculptural light.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

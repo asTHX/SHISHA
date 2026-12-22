@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  /* Strict 3-Color Palette: Mineral Limestone Canvas, Deep Sumi Ink, Seal Vermilion Accent */
+  --surface-canvas: #EAECE8;
+  --surface-studio: #DDE0DA;
+  --ink-primary: #1A1F1E;
+  --accent-seal: #B83227;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    height: 100dvh;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    overscroll-behavior: none;
+    touch-action: none;
+    background-color: var(--surface-canvas);
+    color: var(--ink-primary);
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-family: "Cormorant Garamond", "Noto Serif SC", Georgia, serif;
+  }
+
+  @media (min-width: 521px) and (min-height: 600px) {
+    html,
+    body,
+    #root {
+      background-color: var(--surface-studio);
+    }
+  }
+}
+
+.font-serif-poetic {
+  font-family: "Cormorant Garamond", "Noto Serif SC", Georgia, serif;
+}
+
+.font-mono-precision {
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.safe-pt {
+  padding-top: max(env(safe-area-inset-top, 0px), 14px);
+}
+
+.safe-pb {
+  padding-bottom: max(env(safe-area-inset-bottom, 0px), 16px);
+}
+
+/* Crisp focus visibility for keyboard/accessibility without visual noise on touch */
+button:focus-visible {
+  outline: 1.5px solid var(--accent-seal);
+  outline-offset: 2px;
+}
